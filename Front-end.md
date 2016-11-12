@@ -1,0 +1,1 @@
+This page contains information about the front-end project.
