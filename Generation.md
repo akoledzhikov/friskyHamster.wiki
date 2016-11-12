@@ -1,1 +1,0 @@
-How the front-end project was generated?
