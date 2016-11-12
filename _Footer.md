@@ -1,1 +1,1 @@
-The frisky Hamster is watching you!
+The frisky hamster is watching you!
